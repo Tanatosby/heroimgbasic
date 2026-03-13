@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EnergyOS Perú</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: #292929;
+    }
+    header {
+        background-color: #333;
+        color: white;
+        padding: 10px 20px;
+        display: flex;
+        justify-content: space-between;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+    }
+    header h1 {
+        margin: 0;
+        color: rgb(79, 191, 19);
+        font-size: 25px;
+    }
+
+    .title {
+        color: rgb(79, 191, 19);;
+    }
+
+    header h1 a {
+        color: rgb(79, 191, 19);
+        text-decoration: none;
+    }
+    nav{
+            display: flex;
+            align-items: center;
+    }
+    nav ul {
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+    }
+    nav ul li {
+        margin-left: 20px;
+    }
+    nav ul li a {
+        color: white;
+        text-decoration: none;
+        font-size: 18px;
+        cursor: pointer;
+    }
+
+    nav ul li a:hover {
+        text-decoration: underline;
+        font-size: 20px;
+    }
+
+    main img{
+        width: 100%;
+        height: 100%;
+        opacity: 0.6;
+    }
+
+    @keyframes logoanimation {
+    from {opacity:0 ;top: 8%;}
+    to {opacity: 1; top: 12%;}
+    }
+
+    @keyframes subtitleanimation {
+    from {opacity:0 ;top: 35%;}
+    to {opacity: 1; top: 44%;}
+    }
+
+    main h1 {
+        text-align: center;
+        font-size: 10vw;
+        position: absolute; 
+        top: 12%;
+        left: 25%;
+        animation-name: logoanimation;
+        animation-duration: 2s;
+    }
+
+    main h2 {
+        position: absolute;
+        top: 44%;
+        left: 50%;
+        transform: translateX(-50%);
+        text-align: center;
+        font-size: 5vw;
+        color: rgb(232, 220, 220);
+        animation-name: subtitleanimation;
+        animation-duration: 2.5s;
+    }
+</style>
+</head>
+<body>
+    <header>
+        <div><h1><a class="title" href="#">EnergyOS</a></h1></div>
+        <nav><ul>
+            <li><a href="#productos">Productos</a></li>
+            <li><a href="#precios">Precios</a></li>
+            <li><a href="#registration">Registro</a></li>
+            <li><a href="#login">Iniciar Sesión</a></li>
+        </ul></nav>
+    </header>
+
+    <main>
+        <img src="monitoring.png" alt="Imagen de control energético" style="width: 100%; height: auto;">
+        <h1 class="title">EnergyOS</h1>
+        <div>
+        <h2>
+            Gestiona tu consumo energético de manera eficiente
+        </h2>
+        <h3>    
+            EnergyOS Perú es una plataforma innovadora diseñada para ayudarte a monitorear, analizar y optimizar tu consumo de energía. Monitoreo, alertas predictivas, dashboards inteligentes y reportes automáticos son solo algunas de las características que ofrecemos para que puedas tomar decisiones informadas y reducir tus costos energéticos. Con EnergyOS Perú, tendrás el control total sobre tu consumo energético, permitiéndote ahorrar dinero y contribuir al cuidado del medio ambiente.
+        </h3>
+        </div>
+
+
+    </main>
+
+
+</body>
+</html>
